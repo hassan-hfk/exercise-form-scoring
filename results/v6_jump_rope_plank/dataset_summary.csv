@@ -1,0 +1,18 @@
+exercise,label,train,val,test,total
+jump_rope,correct (level 1),718,103,54,875
+jump_rope,incorrect (level 1),1359,239,152,1750
+jump_rope,  of which fault not in our list,181,22,9,212
+jump_rope,no_jump,172,18,10,200
+jump_rope,heels_only,191,23,11,225
+jump_rope,side_to_side,591,157,110,858
+jump_rope,no_wrist_circles,850,172,120,1142
+plank,correct (level 1),394,77,54,525
+plank,incorrect (level 1),3929,785,524,5238
+plank,  of which fault not in our list,356,70,46,472
+plank,hip_sag,992,198,135,1325
+plank,hip_pike,421,85,56,562
+plank,head_down,471,94,64,629
+plank,head_up,373,75,49,497
+plank,on_knees,616,123,83,822
+plank,shoulders_shrugged,392,78,50,520
+plank,arms_wide,308,62,41,411

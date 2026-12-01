@@ -1,0 +1,3 @@
+exercise,test_clips,correct_clips,correct_threshold,gru_correct_AUC,fused_correct_called_correct,fused_incorrect_caught,fused_balanced_acc,fused_no_cnn_correct_called_correct,fused_no_cnn_incorrect_caught,fused_no_cnn_balanced_acc
+jump_rope,206,54,0.22,0.991,0.815,0.98,0.898,0.815,0.98,0.898
+plank,577,54,0.29000000000000004,0.853,0.0,0.99,0.495,0.0,0.99,0.495

@@ -1,0 +1,31 @@
+exercise,clip,truth,qevd_faults,v5_kaggle,v5_ok,v51,v51_ok,v51_faults,v51_minor,v51_score
+squat,00002456,correct,[],incorrect,False,correct,True,[],['knees_over_toes'],72
+squat,00023429,correct,[],incorrect,False,correct,True,[],['knees_over_toes'],77
+squat,00253969,correct,[],incorrect,False,correct,True,[],['shallow'],50
+squat,00210864,incorrect,['shallow'],incorrect,True,incorrect,True,"['knees_over_toes', 'shallow', 'stance_narrow']",[],16
+squat,00156018,incorrect,"['shallow', 'torso_lean']",incorrect,True,incorrect,True,"['shallow', 'torso_lean']",[],16
+squat,00167553,incorrect,"['knees_over_toes', 'stance_wide']",incorrect,True,incorrect,True,['knees_over_toes'],[],30
+squat,00097800,incorrect,['stance_wide'],incorrect,True,incorrect,True,['stance_wide'],[],35
+squat,00233133,incorrect,['stance_narrow'],incorrect,True,incorrect,True,['stance_narrow'],[],38
+squat,00066733,incorrect,['shallow'],incorrect,True,incorrect,True,['shallow'],[],24
+squat,00230514,incorrect,"['shallow', 'torso_lean']",incorrect,True,incorrect,True,"['shallow', 'torso_lean']",[],23
+pushup,00196667,correct,[],correct,True,correct,True,[],[],55
+pushup,00183525,correct,[],incorrect,False,incorrect,False,"['hip_pike', 'hip_sag']",[],13
+pushup,00272558,correct,[],correct,True,correct,True,[],[],77
+pushup,00249124,incorrect,"['hip_pike', 'shallow']",incorrect,True,incorrect,True,"['hip_pike', 'hip_sag', 'no_lockout', 'shallow']",[],4
+pushup,00272079,incorrect,['hip_sag'],incorrect,True,incorrect,True,"['hip_pike', 'hip_sag']",[],29
+pushup,00296631,incorrect,['hip_pike'],incorrect,True,incorrect,True,"['hip_pike', 'no_lockout', 'shallow']",[],41
+pushup,00221161,incorrect,['head_down'],incorrect,True,incorrect,True,"['head_down', 'hip_pike']",[],17
+pushup,00272365,incorrect,['shallow'],incorrect,True,incorrect,True,"['head_down', 'hip_pike', 'hip_sag', 'no_lockout']",[],14
+pushup,00028262,incorrect,"['hip_sag', 'shallow']",incorrect,True,incorrect,True,"['no_lockout', 'shallow']",[],52
+pushup,00259852,incorrect,"['hip_pike', 'shallow']",incorrect,True,incorrect,True,"['hip_sag', 'shallow']",[],51
+lunge,00076322,correct,[],correct,True,correct,True,[],[],100
+lunge,00113173,correct,[],correct,True,correct,True,[],[],100
+lunge,00108810,correct,[],correct,True,correct,True,[],[],100
+lunge,00113771,incorrect,"['back_knee_straight', 'shallow', 'torso_lean']",incorrect,True,incorrect,True,['torso_lean'],[],19
+lunge,00293365,incorrect,['knee_over_toes'],incorrect,True,incorrect,True,"['form_issue', 'knee_over_toes']",[],39
+lunge,00271092,incorrect,"['shallow', 'torso_lean']",incorrect,True,incorrect,True,"['back_knee_straight', 'torso_lean']",[],15
+lunge,00141753,incorrect,"['back_knee_straight', 'shallow']",incorrect,True,incorrect,True,['back_knee_straight'],[],23
+lunge,00145982,incorrect,['shallow'],incorrect,True,incorrect,True,['shallow'],[],28
+lunge,00252812,incorrect,['knee_over_toes'],incorrect,True,incorrect,True,['knee_over_toes'],['knee_over_toes'],43
+lunge,00272909,incorrect,['torso_lean'],incorrect,True,incorrect,True,"['knee_over_toes', 'torso_lean']",[],25

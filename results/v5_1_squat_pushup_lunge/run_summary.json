@@ -1,0 +1,1170 @@
+{
+ "parts_used": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "part_status": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok"
+ },
+ "exercises": {
+  "squat": [
+   "squats"
+  ],
+  "pushup": [
+   "pushups"
+  ],
+  "lunge": [
+   "alternating forward lunges",
+   "lunges (left leg out in front)",
+   "lunges (right leg out in front)"
+  ]
+ },
+ "clips": {
+  "test": {
+   "lunge": 421,
+   "pushup": 314,
+   "squat": 385
+  },
+  "train": {
+   "lunge": 3333,
+   "pushup": 2344,
+   "squat": 2863
+  },
+  "val": {
+   "lunge": 641,
+   "pushup": 475,
+   "squat": 572
+  }
+ },
+ "faults": {
+  "squat": [
+   "shallow",
+   "knees_inward",
+   "torso_lean",
+   "knees_over_toes",
+   "stance_wide",
+   "stance_narrow"
+  ],
+  "pushup": [
+   "shallow",
+   "hip_sag",
+   "hip_pike",
+   "head_down",
+   "no_lockout"
+  ],
+  "lunge": [
+   "shallow",
+   "knee_over_toes",
+   "torso_lean",
+   "back_knee_straight"
+  ]
+ },
+ "rule_thresholds": [
+  {
+   "exercise": "squat",
+   "fault": "shallow",
+   "metric": "hip_drop",
+   "dir": "<",
+   "default": 0.5,
+   "n_pos": 1972,
+   "n_neg": 3617,
+   "threshold": 0.3133333333333333,
+   "bal_acc": 0.786990846694755,
+   "fitted": true
+  },
+  {
+   "exercise": "squat",
+   "fault": "knees_inward",
+   "metric": "knee_gap_ratio",
+   "dir": "<",
+   "default": 0.8,
+   "n_pos": 80,
+   "n_neg": 276,
+   "threshold": 0.875,
+   "bal_acc": 0.9548913043478261,
+   "fitted": true
+  },
+  {
+   "exercise": "squat",
+   "fault": "torso_lean",
+   "metric": "trunk_angle",
+   "dir": ">",
+   "default": 50.0,
+   "n_pos": 5,
+   "n_neg": 25,
+   "threshold": 50.0,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "squat",
+   "fault": "knees_over_toes",
+   "metric": "knee_fwd",
+   "dir": ">",
+   "default": 0.45,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 0.45,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "squat",
+   "fault": "stance_wide",
+   "metric": "stance_ratio",
+   "dir": ">",
+   "default": 1.7,
+   "n_pos": 929,
+   "n_neg": 3971,
+   "threshold": 1.5,
+   "bal_acc": 0.7105843251625956,
+   "fitted": true
+  },
+  {
+   "exercise": "squat",
+   "fault": "stance_narrow",
+   "metric": "stance_ratio",
+   "dir": "<",
+   "default": 0.75,
+   "n_pos": 769,
+   "n_neg": 3775,
+   "threshold": 0.91,
+   "bal_acc": 0.8577378379076637,
+   "fitted": true
+  },
+  {
+   "exercise": "pushup",
+   "fault": "shallow",
+   "metric": "shoulder_drop",
+   "dir": "<",
+   "default": 0.45,
+   "n_pos": 1552,
+   "n_neg": 2640,
+   "threshold": 0.27999999999999997,
+   "bal_acc": 0.8197340674789129,
+   "fitted": true
+  },
+  {
+   "exercise": "pushup",
+   "fault": "hip_sag",
+   "metric": "hip_dev",
+   "dir": ">",
+   "default": 0.05,
+   "n_pos": 0,
+   "n_neg": 3,
+   "threshold": 0.05,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "pushup",
+   "fault": "hip_pike",
+   "metric": "hip_dev",
+   "dir": "<",
+   "default": -0.06,
+   "n_pos": 1,
+   "n_neg": 3,
+   "threshold": -0.06,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "pushup",
+   "fault": "no_lockout",
+   "metric": "elbow_max",
+   "dir": "<",
+   "default": 155.0,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 155.0,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "lunge",
+   "fault": "shallow",
+   "metric": "hip_drop",
+   "dir": "<",
+   "default": 0.43,
+   "n_pos": 1722,
+   "n_neg": 3692,
+   "threshold": 0.2,
+   "bal_acc": 0.63802373339474,
+   "fitted": true
+  },
+  {
+   "exercise": "lunge",
+   "fault": "knee_over_toes",
+   "metric": "front_knee_fwd",
+   "dir": ">",
+   "default": 0.25,
+   "n_pos": 138,
+   "n_neg": 289,
+   "threshold": 0.2,
+   "bal_acc": 0.7160749210170001,
+   "fitted": true
+  },
+  {
+   "exercise": "lunge",
+   "fault": "torso_lean",
+   "metric": "trunk_angle",
+   "dir": ">",
+   "default": 25.0,
+   "n_pos": 0,
+   "n_neg": 31,
+   "threshold": 25.0,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "lunge",
+   "fault": "back_knee_straight",
+   "metric": "back_knee_angle",
+   "dir": ">",
+   "default": 135.0,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 135.0,
+   "bal_acc": NaN,
+   "fitted": false
+  }
+ ],
+ "fusion_thresholds": {
+  "squat": {
+   "shallow": 0.36,
+   "knees_inward": 0.8,
+   "torso_lean": 0.72,
+   "knees_over_toes": 0.45999999999999996,
+   "stance_wide": 0.45999999999999996,
+   "stance_narrow": 0.56,
+   "_correct": 0.48000000000000004
+  },
+  "pushup": {
+   "shallow": 0.3,
+   "hip_sag": 0.38,
+   "hip_pike": 0.3,
+   "head_down": 0.6799999999999999,
+   "no_lockout": 0.5,
+   "_correct": 0.28
+  },
+  "lunge": {
+   "shallow": 0.48,
+   "knee_over_toes": 0.6,
+   "torso_lean": 0.5800000000000001,
+   "back_knee_straight": 0.62,
+   "_correct": 0.41000000000000003
+  }
+ },
+ "test_results": [
+  {
+   "exercise": "squat",
+   "fault": "shallow",
+   "test_clips": 385,
+   "positives": 144,
+   "rule_coverage": 1.0,
+   "rule_AP": 0.548,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.875,
+   "cnn_coverage": 0.98,
+   "cnn_AP": 0.843,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.774,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.745,
+   "fused_precision": 0.693,
+   "fused_recall": 0.785,
+   "fused_F1": 0.736,
+   "fused_no_cnn_precision": 0.634,
+   "fused_no_cnn_recall": 0.757,
+   "fused_no_cnn_F1": 0.69,
+   "threshold": 0.36
+  },
+  {
+   "exercise": "squat",
+   "fault": "knees_inward",
+   "test_clips": 0,
+   "positives": 0,
+   "rule_coverage": NaN,
+   "rule_AP": NaN,
+   "gru_coverage": NaN,
+   "gru_AP": NaN,
+   "cnn_coverage": NaN,
+   "cnn_AP": NaN,
+   "fused_coverage": NaN,
+   "fused_AP": NaN,
+   "fused_no_cnn_coverage": NaN,
+   "fused_no_cnn_AP": NaN,
+   "fused_precision": NaN,
+   "fused_recall": NaN,
+   "fused_F1": NaN,
+   "fused_no_cnn_precision": NaN,
+   "fused_no_cnn_recall": NaN,
+   "fused_no_cnn_F1": NaN,
+   "threshold": 0.8
+  },
+  {
+   "exercise": "squat",
+   "fault": "torso_lean",
+   "test_clips": 376,
+   "positives": 63,
+   "rule_coverage": 0.0,
+   "rule_AP": NaN,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.695,
+   "cnn_coverage": 0.98,
+   "cnn_AP": 0.379,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.613,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.695,
+   "fused_precision": 0.603,
+   "fused_recall": 0.651,
+   "fused_F1": 0.626,
+   "fused_no_cnn_precision": 0.533,
+   "fused_no_cnn_recall": 0.778,
+   "fused_no_cnn_F1": 0.632,
+   "threshold": 0.72
+  },
+  {
+   "exercise": "squat",
+   "fault": "knees_over_toes",
+   "test_clips": 376,
+   "positives": 68,
+   "rule_coverage": 0.0,
+   "rule_AP": NaN,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.515,
+   "cnn_coverage": 0.98,
+   "cnn_AP": 0.342,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.501,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.515,
+   "fused_precision": 0.384,
+   "fused_recall": 0.706,
+   "fused_F1": 0.497,
+   "fused_no_cnn_precision": 0.345,
+   "fused_no_cnn_recall": 0.735,
+   "fused_no_cnn_F1": 0.469,
+   "threshold": 0.45999999999999996
+  },
+  {
+   "exercise": "squat",
+   "fault": "stance_wide",
+   "test_clips": 385,
+   "positives": 71,
+   "rule_coverage": 0.99,
+   "rule_AP": 0.517,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.74,
+   "cnn_coverage": 0.98,
+   "cnn_AP": 0.635,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.64,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.665,
+   "fused_precision": 0.621,
+   "fused_recall": 0.507,
+   "fused_F1": 0.558,
+   "fused_no_cnn_precision": 0.552,
+   "fused_no_cnn_recall": 0.521,
+   "fused_no_cnn_F1": 0.536,
+   "threshold": 0.45999999999999996
+  },
+  {
+   "exercise": "squat",
+   "fault": "stance_narrow",
+   "test_clips": 385,
+   "positives": 67,
+   "rule_coverage": 0.99,
+   "rule_AP": 0.338,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.843,
+   "cnn_coverage": 0.98,
+   "cnn_AP": 0.709,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.819,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.818,
+   "fused_precision": 0.593,
+   "fused_recall": 0.806,
+   "fused_F1": 0.684,
+   "fused_no_cnn_precision": 0.437,
+   "fused_no_cnn_recall": 0.821,
+   "fused_no_cnn_F1": 0.57,
+   "threshold": 0.56
+  },
+  {
+   "exercise": "pushup",
+   "fault": "shallow",
+   "test_clips": 171,
+   "positives": 72,
+   "rule_coverage": 1.0,
+   "rule_AP": 0.796,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.879,
+   "cnn_coverage": 0.89,
+   "cnn_AP": 0.896,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.889,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.873,
+   "fused_precision": 0.766,
+   "fused_recall": 0.819,
+   "fused_F1": 0.792,
+   "fused_no_cnn_precision": 0.744,
+   "fused_no_cnn_recall": 0.806,
+   "fused_no_cnn_F1": 0.773,
+   "threshold": 0.3
+  },
+  {
+   "exercise": "pushup",
+   "fault": "hip_sag",
+   "test_clips": 37,
+   "positives": 14,
+   "rule_coverage": 0.0,
+   "rule_AP": NaN,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.338,
+   "cnn_coverage": 0.73,
+   "cnn_AP": 0.333,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.337,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.338,
+   "fused_precision": 0.294,
+   "fused_recall": 0.357,
+   "fused_F1": 0.323,
+   "fused_no_cnn_precision": 0.294,
+   "fused_no_cnn_recall": 0.357,
+   "fused_no_cnn_F1": 0.323,
+   "threshold": 0.38
+  },
+  {
+   "exercise": "pushup",
+   "fault": "hip_pike",
+   "test_clips": 49,
+   "positives": 23,
+   "rule_coverage": 0.0,
+   "rule_AP": NaN,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.746,
+   "cnn_coverage": 0.82,
+   "cnn_AP": 0.45,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.743,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.746,
+   "fused_precision": 0.576,
+   "fused_recall": 0.826,
+   "fused_F1": 0.679,
+   "fused_no_cnn_precision": 0.6,
+   "fused_no_cnn_recall": 0.783,
+   "fused_no_cnn_F1": 0.679,
+   "threshold": 0.3
+  },
+  {
+   "exercise": "pushup",
+   "fault": "head_down",
+   "test_clips": 35,
+   "positives": 6,
+   "rule_coverage": 0.0,
+   "rule_AP": NaN,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.958,
+   "cnn_coverage": 0.77,
+   "cnn_AP": 0.111,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.958,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.958,
+   "fused_precision": 0.667,
+   "fused_recall": 1.0,
+   "fused_F1": 0.8,
+   "fused_no_cnn_precision": 0.667,
+   "fused_no_cnn_recall": 1.0,
+   "fused_no_cnn_F1": 0.8,
+   "threshold": 0.6799999999999999
+  },
+  {
+   "exercise": "pushup",
+   "fault": "no_lockout",
+   "test_clips": 0,
+   "positives": 0,
+   "rule_coverage": NaN,
+   "rule_AP": NaN,
+   "gru_coverage": NaN,
+   "gru_AP": NaN,
+   "cnn_coverage": NaN,
+   "cnn_AP": NaN,
+   "fused_coverage": NaN,
+   "fused_AP": NaN,
+   "fused_no_cnn_coverage": NaN,
+   "fused_no_cnn_AP": NaN,
+   "fused_precision": NaN,
+   "fused_recall": NaN,
+   "fused_F1": NaN,
+   "fused_no_cnn_precision": NaN,
+   "fused_no_cnn_recall": NaN,
+   "fused_no_cnn_F1": NaN,
+   "threshold": 0.5
+  },
+  {
+   "exercise": "lunge",
+   "fault": "shallow",
+   "test_clips": 321,
+   "positives": 93,
+   "rule_coverage": 1.0,
+   "rule_AP": 0.61,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.749,
+   "cnn_coverage": 0.98,
+   "cnn_AP": 0.488,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.652,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.71,
+   "fused_precision": 0.522,
+   "fused_recall": 0.903,
+   "fused_F1": 0.661,
+   "fused_no_cnn_precision": 0.475,
+   "fused_no_cnn_recall": 0.935,
+   "fused_no_cnn_F1": 0.63,
+   "threshold": 0.48
+  },
+  {
+   "exercise": "lunge",
+   "fault": "knee_over_toes",
+   "test_clips": 222,
+   "positives": 35,
+   "rule_coverage": 0.0,
+   "rule_AP": NaN,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.648,
+   "cnn_coverage": 0.98,
+   "cnn_AP": 0.235,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.741,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.648,
+   "fused_precision": 0.833,
+   "fused_recall": 0.429,
+   "fused_F1": 0.566,
+   "fused_no_cnn_precision": 0.545,
+   "fused_no_cnn_recall": 0.686,
+   "fused_no_cnn_F1": 0.608,
+   "threshold": 0.6
+  },
+  {
+   "exercise": "lunge",
+   "fault": "torso_lean",
+   "test_clips": 224,
+   "positives": 50,
+   "rule_coverage": 0.01,
+   "rule_AP": NaN,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.853,
+   "cnn_coverage": 0.98,
+   "cnn_AP": 0.379,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.759,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.853,
+   "fused_precision": 0.795,
+   "fused_recall": 0.7,
+   "fused_F1": 0.745,
+   "fused_no_cnn_precision": 0.826,
+   "fused_no_cnn_recall": 0.76,
+   "fused_no_cnn_F1": 0.792,
+   "threshold": 0.5800000000000001
+  },
+  {
+   "exercise": "lunge",
+   "fault": "back_knee_straight",
+   "test_clips": 222,
+   "positives": 45,
+   "rule_coverage": 0.0,
+   "rule_AP": NaN,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.855,
+   "cnn_coverage": 0.98,
+   "cnn_AP": 0.511,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.792,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.855,
+   "fused_precision": 0.719,
+   "fused_recall": 0.911,
+   "fused_F1": 0.804,
+   "fused_no_cnn_precision": 0.645,
+   "fused_no_cnn_recall": 0.889,
+   "fused_no_cnn_F1": 0.748,
+   "threshold": 0.62
+  }
+ ],
+ "correct_auc": [
+  {
+   "exercise": "squat",
+   "test_clips": 385,
+   "correct_clips": 66,
+   "correct_threshold": 0.48000000000000004,
+   "gru_correct_AUC": 0.872,
+   "fused_correct_called_correct": 0.273,
+   "fused_incorrect_caught": 0.959,
+   "fused_balanced_acc": 0.616,
+   "fused_no_cnn_correct_called_correct": 0.167,
+   "fused_no_cnn_incorrect_caught": 0.966,
+   "fused_no_cnn_balanced_acc": 0.566
+  },
+  {
+   "exercise": "pushup",
+   "test_clips": 314,
+   "correct_clips": 7,
+   "correct_threshold": 0.28,
+   "gru_correct_AUC": 0.713,
+   "fused_correct_called_correct": 0.286,
+   "fused_incorrect_caught": 0.997,
+   "fused_balanced_acc": 0.641,
+   "fused_no_cnn_correct_called_correct": 0.286,
+   "fused_no_cnn_incorrect_caught": 0.993,
+   "fused_no_cnn_balanced_acc": 0.64
+  },
+  {
+   "exercise": "lunge",
+   "test_clips": 421,
+   "correct_clips": 81,
+   "correct_threshold": 0.41000000000000003,
+   "gru_correct_AUC": 0.945,
+   "fused_correct_called_correct": 0.852,
+   "fused_incorrect_caught": 0.891,
+   "fused_balanced_acc": 0.872,
+   "fused_no_cnn_correct_called_correct": 0.667,
+   "fused_no_cnn_incorrect_caught": 0.929,
+   "fused_no_cnn_balanced_acc": 0.798
+  }
+ ],
+ "demo": [
+  {
+   "exercise": "squat",
+   "clip": "00002456",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "90 degrees | no obvious issue | shoulder-width",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "knees_over_toes"
+   ],
+   "reps": 2,
+   "mean_score": 75,
+   "verdict_ok": false,
+   "error": null
+  },
+  {
+   "exercise": "squat",
+   "clip": "00023429",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "90 degrees | no obvious issue | shoulder-width",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "knees_over_toes"
+   ],
+   "reps": 2,
+   "mean_score": 82,
+   "verdict_ok": false,
+   "error": null
+  },
+  {
+   "exercise": "squat",
+   "clip": "00253969",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "90 degrees | no obvious issue | shoulder-width",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "shallow"
+   ],
+   "reps": 2,
+   "mean_score": 57,
+   "verdict_ok": false,
+   "error": null
+  },
+  {
+   "exercise": "squat",
+   "clip": "00210864",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "shallow"
+   ],
+   "qevd_tags": "insufficient | shoulder-width",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "knees_over_toes",
+    "shallow",
+    "stance_narrow"
+   ],
+   "reps": 2,
+   "mean_score": 25,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "squat",
+   "clip": "00156018",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "shallow",
+    "torso_lean"
+   ],
+   "qevd_tags": "back not straight | shallow | shoulder-width",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "shallow",
+    "stance_narrow",
+    "torso_lean"
+   ],
+   "reps": 2,
+   "mean_score": 25,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "squat",
+   "clip": "00167553",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "knees_over_toes",
+    "stance_wide"
+   ],
+   "qevd_tags": "knees over toes | over 90 degrees | plie | shoulder-width",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "knees_over_toes"
+   ],
+   "reps": 1,
+   "mean_score": 36,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "squat",
+   "clip": "00097800",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "stance_wide"
+   ],
+   "qevd_tags": "90 degrees | no obvious issue | wide",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "stance_wide"
+   ],
+   "reps": 1,
+   "mean_score": 36,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "squat",
+   "clip": "00233133",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "stance_narrow"
+   ],
+   "qevd_tags": "90 degrees | narrow | no obvious issue",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "stance_narrow"
+   ],
+   "reps": 2,
+   "mean_score": 39,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "squat",
+   "clip": "00066733",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "shallow"
+   ],
+   "qevd_tags": "insufficient | shoulder-width",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "shallow"
+   ],
+   "reps": 2,
+   "mean_score": 25,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "squat",
+   "clip": "00230514",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "shallow",
+    "torso_lean"
+   ],
+   "qevd_tags": "back not straight | shallow | shoulder-width",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "stance_narrow",
+    "torso_lean"
+   ],
+   "reps": 1,
+   "mean_score": 29,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "pushup",
+   "clip": "00196667",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "90 degrees | shoulder-width",
+   "pipeline_level1": "correct",
+   "pipeline_faults": [],
+   "reps": 1,
+   "mean_score": 54,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "pushup",
+   "clip": "00183525",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "90 degrees | shoulder-width",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "hip_pike",
+    "hip_sag",
+    "shallow"
+   ],
+   "reps": 2,
+   "mean_score": 12,
+   "verdict_ok": false,
+   "error": null
+  },
+  {
+   "exercise": "pushup",
+   "clip": "00272558",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "90 degrees",
+   "pipeline_level1": "correct",
+   "pipeline_faults": [],
+   "reps": 2,
+   "mean_score": 77,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "pushup",
+   "clip": "00249124",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "shallow",
+    "hip_pike"
+   ],
+   "qevd_tags": "elevated hips | shallow | very wide",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "hip_pike",
+    "hip_sag",
+    "no_lockout",
+    "shallow"
+   ],
+   "reps": 4,
+   "mean_score": 4,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "pushup",
+   "clip": "00272079",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "hip_sag"
+   ],
+   "qevd_tags": "90 degrees | butt sinking | shoulder-width",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "hip_pike",
+    "hip_sag"
+   ],
+   "reps": 3,
+   "mean_score": 28,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "pushup",
+   "clip": "00296631",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "hip_pike"
+   ],
+   "qevd_tags": "90 degrees | elevated hips | narrow",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "hip_pike",
+    "no_lockout",
+    "shallow"
+   ],
+   "reps": 2,
+   "mean_score": 40,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "pushup",
+   "clip": "00221161",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "head_down"
+   ],
+   "qevd_tags": "90 degrees | head down | wide",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "head_down",
+    "hip_pike",
+    "hip_sag"
+   ],
+   "reps": 1,
+   "mean_score": 15,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "pushup",
+   "clip": "00272365",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "shallow"
+   ],
+   "qevd_tags": "shallow | wide",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "head_down",
+    "hip_pike",
+    "hip_sag"
+   ],
+   "reps": 2,
+   "mean_score": 13,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "pushup",
+   "clip": "00028262",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "shallow",
+    "hip_sag"
+   ],
+   "qevd_tags": "butt sinking | shallow | shoulder-width",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "no_lockout",
+    "shallow"
+   ],
+   "reps": 2,
+   "mean_score": 51,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "pushup",
+   "clip": "00259852",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "shallow",
+    "hip_pike"
+   ],
+   "qevd_tags": "elevated hips | shallow | shoulder-width",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "hip_pike",
+    "hip_sag",
+    "shallow"
+   ],
+   "reps": 3,
+   "mean_score": 46,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "lunge",
+   "clip": "00076322",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "hands behind head | no obvious issue",
+   "pipeline_level1": "correct",
+   "pipeline_faults": [],
+   "reps": 2,
+   "mean_score": 95,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "lunge",
+   "clip": "00113173",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "hands behind head | no obvious issue",
+   "pipeline_level1": "correct",
+   "pipeline_faults": [],
+   "reps": 1,
+   "mean_score": 91,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "lunge",
+   "clip": "00108810",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "hands behind head | no obvious issue",
+   "pipeline_level1": "correct",
+   "pipeline_faults": [],
+   "reps": 1,
+   "mean_score": 78,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "lunge",
+   "clip": "00113771",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "shallow",
+    "torso_lean",
+    "back_knee_straight"
+   ],
+   "qevd_tags": "depth=2 | leaning forward | low turnover | normal width | not bending back leg",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "torso_lean"
+   ],
+   "reps": 1,
+   "mean_score": 32,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "lunge",
+   "clip": "00293365",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "knee_over_toes"
+   ],
+   "qevd_tags": "front knee going forward over toes",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "form_issue"
+   ],
+   "reps": 2,
+   "mean_score": 38,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "lunge",
+   "clip": "00271092",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "shallow",
+    "torso_lean"
+   ],
+   "qevd_tags": "depth=2 | leaning forward | normal speed | normal width | not alternating",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "back_knee_straight",
+    "shallow",
+    "torso_lean"
+   ],
+   "reps": 2,
+   "mean_score": 22,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "lunge",
+   "clip": "00141753",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "shallow",
+    "back_knee_straight"
+   ],
+   "qevd_tags": "User is going fast | depth=2 | high turnover | not alternating | not bending back leg | wide",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "back_knee_straight",
+    "shallow"
+   ],
+   "reps": 1,
+   "mean_score": 31,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "lunge",
+   "clip": "00145982",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "shallow"
+   ],
+   "qevd_tags": "depth=1 | narrow | no obvious issue | normal speed",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "shallow"
+   ],
+   "reps": 2,
+   "mean_score": 34,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "lunge",
+   "clip": "00252812",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "knee_over_toes"
+   ],
+   "qevd_tags": "front knee going forward over toes",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "knee_over_toes",
+    "shallow"
+   ],
+   "reps": 2,
+   "mean_score": 44,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "lunge",
+   "clip": "00272909",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "torso_lean"
+   ],
+   "qevd_tags": "depth=3 | leaning forward | narrow | normal speed",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "form_issue"
+   ],
+   "reps": 1,
+   "mean_score": 39,
+   "verdict_ok": true,
+   "error": null
+  }
+ ],
+ "minutes": 217.2
+}

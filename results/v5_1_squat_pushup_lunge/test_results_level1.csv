@@ -1,0 +1,4 @@
+exercise,test_clips,correct_clips,correct_threshold,gru_correct_AUC,fused_correct_called_correct,fused_incorrect_caught,fused_balanced_acc,fused_no_cnn_correct_called_correct,fused_no_cnn_incorrect_caught,fused_no_cnn_balanced_acc
+squat,385,66,0.48000000000000004,0.872,0.273,0.959,0.616,0.167,0.966,0.566
+pushup,314,7,0.28,0.713,0.286,0.997,0.641,0.286,0.993,0.64
+lunge,421,81,0.41000000000000003,0.945,0.852,0.891,0.872,0.667,0.929,0.798

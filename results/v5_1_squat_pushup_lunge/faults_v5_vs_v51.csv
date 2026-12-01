@@ -1,0 +1,27 @@
+exercise,fault,mode,clips,positives,AP,shown_precision,shown_recall,shown_F1
+squat,shallow,"v5 (Kaggle, no CNN)",385,144,0.745,0.634,0.757,0.69
+squat,torso_lean,"v5 (Kaggle, no CNN)",376,63,0.695,0.533,0.778,0.632
+squat,knees_over_toes,"v5 (Kaggle, no CNN)",376,68,0.515,0.345,0.735,0.469
+squat,stance_wide,"v5 (Kaggle, no CNN)",385,71,0.665,0.552,0.521,0.536
+squat,stance_narrow,"v5 (Kaggle, no CNN)",385,67,0.818,0.437,0.821,0.57
+squat,shallow,v5.1,385,144,0.839,0.816,0.799,0.807
+squat,torso_lean,v5.1,376,63,0.695,0.588,0.746,0.657
+squat,knees_over_toes,v5.1,376,68,0.515,0.323,0.75,0.451
+squat,stance_wide,v5.1,385,71,0.665,0.524,0.62,0.568
+squat,stance_narrow,v5.1,385,67,0.843,0.686,0.716,0.701
+pushup,shallow,"v5 (Kaggle, no CNN)",171,72,0.873,0.744,0.806,0.773
+pushup,hip_sag,"v5 (Kaggle, no CNN)",37,14,0.338,0.294,0.357,0.323
+pushup,hip_pike,"v5 (Kaggle, no CNN)",49,23,0.746,0.6,0.783,0.679
+pushup,head_down,"v5 (Kaggle, no CNN)",35,6,0.958,0.667,1.0,0.8
+pushup,shallow,v5.1,171,72,0.873,0.763,0.806,0.784
+pushup,hip_sag,v5.1,37,14,0.338,0.286,0.286,0.286
+pushup,hip_pike,v5.1,49,23,0.746,0.6,0.783,0.679
+pushup,head_down,v5.1,35,6,0.958,0.667,1.0,0.8
+lunge,shallow,"v5 (Kaggle, no CNN)",321,93,0.71,0.475,0.935,0.63
+lunge,knee_over_toes,"v5 (Kaggle, no CNN)",222,35,0.648,0.545,0.686,0.608
+lunge,torso_lean,"v5 (Kaggle, no CNN)",224,50,0.853,0.826,0.76,0.792
+lunge,back_knee_straight,"v5 (Kaggle, no CNN)",222,45,0.855,0.645,0.889,0.748
+lunge,shallow,v5.1,321,93,0.749,0.634,0.763,0.693
+lunge,knee_over_toes,v5.1,222,35,0.648,0.5,0.771,0.607
+lunge,torso_lean,v5.1,224,50,0.853,0.833,0.7,0.761
+lunge,back_knee_straight,v5.1,222,45,0.855,0.709,0.867,0.78

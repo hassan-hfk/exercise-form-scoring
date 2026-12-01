@@ -1,0 +1,25 @@
+exercise,label,train,val,test,total
+squat,correct (level 1),495,98,66,659
+squat,incorrect (level 1),2382,482,319,3183
+squat,  of which fault not in our list,563,133,82,778
+squat,shallow,1058,210,144,1412
+squat,knees_inward (not in QEVD),0,0,0,0
+squat,torso_lean,495,95,63,653
+squat,knees_over_toes,515,101,68,684
+squat,stance_wide,545,108,71,724
+squat,stance_narrow,500,98,67,665
+pushup,correct (level 1),52,10,7,69
+pushup,incorrect (level 1),2351,470,314,3135
+pushup,  of which fault not in our list,2210,432,291,2933
+pushup,shallow,538,107,72,717
+pushup,hip_sag,104,22,14,140
+pushup,hip_pike,176,35,23,234
+pushup,head_down,48,10,6,64
+pushup,no_lockout (not in QEVD),0,0,0,0
+lunge,correct (level 1),576,120,81,777
+lunge,incorrect (level 1),2757,523,340,3620
+lunge,  of which fault not in our list,1671,319,210,2200
+lunge,shallow,844,154,93,1091
+lunge,knee_over_toes,251,48,35,334
+lunge,torso_lean,410,77,50,537
+lunge,back_knee_straight,385,76,45,506

@@ -1,0 +1,1003 @@
+{
+ "parts_used": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "part_status": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok"
+ },
+ "exercises": {
+  "jump_rope": [
+   "air jump rope"
+  ],
+  "plank": [
+   "elbow plank"
+  ]
+ },
+ "clips": {
+  "test": {
+   "jump_rope": 206,
+   "plank": 577
+  },
+  "train": {
+   "jump_rope": 2065,
+   "plank": 4308
+  },
+  "val": {
+   "jump_rope": 342,
+   "plank": 852
+  }
+ },
+ "faults": {
+  "squat": [
+   "shallow",
+   "knees_inward",
+   "torso_lean",
+   "knees_over_toes",
+   "stance_wide",
+   "stance_narrow"
+  ],
+  "pushup": [
+   "shallow",
+   "hip_sag",
+   "hip_pike",
+   "head_down",
+   "no_lockout"
+  ],
+  "lunge": [
+   "shallow",
+   "knee_over_toes",
+   "torso_lean",
+   "back_knee_straight"
+  ],
+  "jump_rope": [
+   "no_jump",
+   "heels_only",
+   "side_to_side",
+   "no_wrist_circles"
+  ],
+  "plank": [
+   "hip_sag",
+   "hip_pike",
+   "head_down",
+   "head_up",
+   "on_knees",
+   "shoulders_shrugged",
+   "arms_wide"
+  ]
+ },
+ "rule_thresholds": [
+  {
+   "exercise": "squat",
+   "fault": "shallow",
+   "metric": "hip_drop",
+   "dir": "<",
+   "default": 0.5,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 0.5,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "squat",
+   "fault": "knees_inward",
+   "metric": "knee_gap_ratio",
+   "dir": "<",
+   "default": 0.8,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 0.8,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "squat",
+   "fault": "torso_lean",
+   "metric": "trunk_angle",
+   "dir": ">",
+   "default": 50.0,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 50.0,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "squat",
+   "fault": "knees_over_toes",
+   "metric": "knee_fwd",
+   "dir": ">",
+   "default": 0.45,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 0.45,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "squat",
+   "fault": "stance_wide",
+   "metric": "stance_ratio",
+   "dir": ">",
+   "default": 1.7,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 1.7,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "squat",
+   "fault": "stance_narrow",
+   "metric": "stance_ratio",
+   "dir": "<",
+   "default": 0.75,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 0.75,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "pushup",
+   "fault": "shallow",
+   "metric": "shoulder_drop",
+   "dir": "<",
+   "default": 0.45,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 0.45,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "pushup",
+   "fault": "hip_sag",
+   "metric": "hip_dev",
+   "dir": ">",
+   "default": 0.05,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 0.05,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "pushup",
+   "fault": "hip_pike",
+   "metric": "hip_dev",
+   "dir": "<",
+   "default": -0.06,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": -0.06,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "pushup",
+   "fault": "no_lockout",
+   "metric": "elbow_max",
+   "dir": "<",
+   "default": 155.0,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 155.0,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "lunge",
+   "fault": "shallow",
+   "metric": "hip_drop",
+   "dir": "<",
+   "default": 0.43,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 0.43,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "lunge",
+   "fault": "knee_over_toes",
+   "metric": "front_knee_fwd",
+   "dir": ">",
+   "default": 0.25,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 0.25,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "lunge",
+   "fault": "torso_lean",
+   "metric": "trunk_angle",
+   "dir": ">",
+   "default": 25.0,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 25.0,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "lunge",
+   "fault": "back_knee_straight",
+   "metric": "back_knee_angle",
+   "dir": ">",
+   "default": 135.0,
+   "n_pos": 0,
+   "n_neg": 0,
+   "threshold": 135.0,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "jump_rope",
+   "fault": "no_jump",
+   "metric": "ankle_lift",
+   "dir": "<",
+   "default": 0.05,
+   "n_pos": 865,
+   "n_neg": 8233,
+   "threshold": 0.045,
+   "bal_acc": 0.9112497358368163,
+   "fitted": true
+  },
+  {
+   "exercise": "jump_rope",
+   "fault": "side_to_side",
+   "metric": "hip_sway",
+   "dir": ">",
+   "default": 0.25,
+   "n_pos": 2487,
+   "n_neg": 6449,
+   "threshold": 0.158,
+   "bal_acc": 0.9627764795606716,
+   "fitted": true
+  },
+  {
+   "exercise": "jump_rope",
+   "fault": "no_wrist_circles",
+   "metric": "wrist_motion",
+   "dir": "<",
+   "default": 0.02,
+   "n_pos": 3846,
+   "n_neg": 6139,
+   "threshold": 0.04,
+   "bal_acc": 0.7959787034582866,
+   "fitted": true
+  },
+  {
+   "exercise": "plank",
+   "fault": "hip_sag",
+   "metric": "hip_dev",
+   "dir": ">",
+   "default": 0.05,
+   "n_pos": 213,
+   "n_neg": 177,
+   "threshold": 0.05,
+   "bal_acc": 0.4943502824858757,
+   "fitted": true
+  },
+  {
+   "exercise": "plank",
+   "fault": "hip_pike",
+   "metric": "hip_dev",
+   "dir": "<",
+   "default": -0.06,
+   "n_pos": 9,
+   "n_neg": 381,
+   "threshold": -0.06,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "plank",
+   "fault": "head_down",
+   "metric": "head_dev",
+   "dir": ">",
+   "default": 0.25,
+   "n_pos": 11,
+   "n_neg": 379,
+   "threshold": 0.25,
+   "bal_acc": NaN,
+   "fitted": false
+  },
+  {
+   "exercise": "plank",
+   "fault": "head_up",
+   "metric": "head_dev",
+   "dir": "<",
+   "default": -0.15,
+   "n_pos": 16,
+   "n_neg": 374,
+   "threshold": -0.325,
+   "bal_acc": 0.9919786096256684,
+   "fitted": true
+  },
+  {
+   "exercise": "plank",
+   "fault": "on_knees",
+   "metric": "knee_angle",
+   "dir": "<",
+   "default": 140.0,
+   "n_pos": 120,
+   "n_neg": 270,
+   "threshold": 110.0,
+   "bal_acc": 0.5018518518518519,
+   "fitted": true
+  },
+  {
+   "exercise": "plank",
+   "fault": "shoulders_shrugged",
+   "metric": "shrug_ratio",
+   "dir": "<",
+   "default": 0.3,
+   "n_pos": 1569,
+   "n_neg": 13916,
+   "threshold": 0.41666666666666663,
+   "bal_acc": 0.6198051689908183,
+   "fitted": true
+  },
+  {
+   "exercise": "plank",
+   "fault": "arms_wide",
+   "metric": "elbow_ratio",
+   "dir": ">",
+   "default": 1.35,
+   "n_pos": 1235,
+   "n_neg": 14250,
+   "threshold": 1.5091666666666668,
+   "bal_acc": 0.69672334682861,
+   "fitted": true
+  }
+ ],
+ "fusion_thresholds": {
+  "jump_rope": {
+   "no_jump": 0.76,
+   "heels_only": 0.76,
+   "side_to_side": 0.56,
+   "no_wrist_circles": 0.42,
+   "_correct": 0.22
+  },
+  "plank": {
+   "hip_sag": 0.5,
+   "hip_pike": 0.76,
+   "head_down": 0.6,
+   "head_up": 0.8,
+   "on_knees": 0.38,
+   "shoulders_shrugged": 0.8,
+   "arms_wide": 0.8,
+   "_correct": 0.29000000000000004
+  }
+ },
+ "test_results": [
+  {
+   "exercise": "jump_rope",
+   "fault": "no_jump",
+   "test_clips": 197,
+   "positives": 10,
+   "rule_coverage": 1.0,
+   "rule_AP": 0.544,
+   "gru_coverage": 1.0,
+   "gru_AP": 1.0,
+   "cnn_coverage": 0.0,
+   "cnn_AP": NaN,
+   "fused_coverage": 1.0,
+   "fused_AP": 1.0,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 1.0,
+   "fused_precision": 0.909,
+   "fused_recall": 1.0,
+   "fused_F1": 0.952,
+   "fused_no_cnn_precision": 0.909,
+   "fused_no_cnn_recall": 1.0,
+   "fused_no_cnn_F1": 0.952,
+   "threshold": 0.76
+  },
+  {
+   "exercise": "jump_rope",
+   "fault": "heels_only",
+   "test_clips": 197,
+   "positives": 11,
+   "rule_coverage": 0.0,
+   "rule_AP": NaN,
+   "gru_coverage": 1.0,
+   "gru_AP": 1.0,
+   "cnn_coverage": 0.0,
+   "cnn_AP": NaN,
+   "fused_coverage": 1.0,
+   "fused_AP": 1.0,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 1.0,
+   "fused_precision": 0.917,
+   "fused_recall": 1.0,
+   "fused_F1": 0.957,
+   "fused_no_cnn_precision": 0.917,
+   "fused_no_cnn_recall": 1.0,
+   "fused_no_cnn_F1": 0.957,
+   "threshold": 0.76
+  },
+  {
+   "exercise": "jump_rope",
+   "fault": "side_to_side",
+   "test_clips": 197,
+   "positives": 110,
+   "rule_coverage": 1.0,
+   "rule_AP": 0.989,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.999,
+   "cnn_coverage": 0.0,
+   "cnn_AP": NaN,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.996,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.996,
+   "fused_precision": 0.965,
+   "fused_recall": 1.0,
+   "fused_F1": 0.982,
+   "fused_no_cnn_precision": 0.965,
+   "fused_no_cnn_recall": 1.0,
+   "fused_no_cnn_F1": 0.982,
+   "threshold": 0.56
+  },
+  {
+   "exercise": "jump_rope",
+   "fault": "no_wrist_circles",
+   "test_clips": 206,
+   "positives": 120,
+   "rule_coverage": 1.0,
+   "rule_AP": 0.922,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.995,
+   "cnn_coverage": 0.0,
+   "cnn_AP": NaN,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.991,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.991,
+   "fused_precision": 0.92,
+   "fused_recall": 0.958,
+   "fused_F1": 0.939,
+   "fused_no_cnn_precision": 0.92,
+   "fused_no_cnn_recall": 0.958,
+   "fused_no_cnn_F1": 0.939,
+   "threshold": 0.42
+  },
+  {
+   "exercise": "plank",
+   "fault": "hip_sag",
+   "test_clips": 531,
+   "positives": 135,
+   "rule_coverage": 0.04,
+   "rule_AP": 0.682,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.624,
+   "cnn_coverage": 0.0,
+   "cnn_AP": NaN,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.6,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.6,
+   "fused_precision": 0.424,
+   "fused_recall": 0.77,
+   "fused_F1": 0.547,
+   "fused_no_cnn_precision": 0.424,
+   "fused_no_cnn_recall": 0.77,
+   "fused_no_cnn_F1": 0.547,
+   "threshold": 0.5
+  },
+  {
+   "exercise": "plank",
+   "fault": "hip_pike",
+   "test_clips": 531,
+   "positives": 56,
+   "rule_coverage": 0.04,
+   "rule_AP": 0.045,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.563,
+   "cnn_coverage": 0.0,
+   "cnn_AP": NaN,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.563,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.563,
+   "fused_precision": 0.406,
+   "fused_recall": 0.696,
+   "fused_F1": 0.513,
+   "fused_no_cnn_precision": 0.406,
+   "fused_no_cnn_recall": 0.696,
+   "fused_no_cnn_F1": 0.513,
+   "threshold": 0.76
+  },
+  {
+   "exercise": "plank",
+   "fault": "head_down",
+   "test_clips": 531,
+   "positives": 63,
+   "rule_coverage": 0.04,
+   "rule_AP": NaN,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.839,
+   "cnn_coverage": 0.0,
+   "cnn_AP": NaN,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.839,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.839,
+   "fused_precision": 0.667,
+   "fused_recall": 0.952,
+   "fused_F1": 0.784,
+   "fused_no_cnn_precision": 0.667,
+   "fused_no_cnn_recall": 0.952,
+   "fused_no_cnn_F1": 0.784,
+   "threshold": 0.6
+  },
+  {
+   "exercise": "plank",
+   "fault": "head_up",
+   "test_clips": 531,
+   "positives": 49,
+   "rule_coverage": 0.04,
+   "rule_AP": 1.0,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.81,
+   "cnn_coverage": 0.0,
+   "cnn_AP": NaN,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.804,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.804,
+   "fused_precision": 0.467,
+   "fused_recall": 0.878,
+   "fused_F1": 0.61,
+   "fused_no_cnn_precision": 0.467,
+   "fused_no_cnn_recall": 0.878,
+   "fused_no_cnn_F1": 0.61,
+   "threshold": 0.8
+  },
+  {
+   "exercise": "plank",
+   "fault": "on_knees",
+   "test_clips": 531,
+   "positives": 83,
+   "rule_coverage": 0.04,
+   "rule_AP": 0.182,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.473,
+   "cnn_coverage": 0.0,
+   "cnn_AP": NaN,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.433,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.433,
+   "fused_precision": 0.308,
+   "fused_recall": 0.916,
+   "fused_F1": 0.461,
+   "fused_no_cnn_precision": 0.308,
+   "fused_no_cnn_recall": 0.916,
+   "fused_no_cnn_F1": 0.461,
+   "threshold": 0.38
+  },
+  {
+   "exercise": "plank",
+   "fault": "shoulders_shrugged",
+   "test_clips": 531,
+   "positives": 50,
+   "rule_coverage": 0.96,
+   "rule_AP": 0.161,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.526,
+   "cnn_coverage": 0.0,
+   "cnn_AP": NaN,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.468,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.468,
+   "fused_precision": 0.396,
+   "fused_recall": 0.72,
+   "fused_F1": 0.511,
+   "fused_no_cnn_precision": 0.396,
+   "fused_no_cnn_recall": 0.72,
+   "fused_no_cnn_F1": 0.511,
+   "threshold": 0.8
+  },
+  {
+   "exercise": "plank",
+   "fault": "arms_wide",
+   "test_clips": 531,
+   "positives": 41,
+   "rule_coverage": 0.96,
+   "rule_AP": 0.252,
+   "gru_coverage": 1.0,
+   "gru_AP": 0.567,
+   "cnn_coverage": 0.0,
+   "cnn_AP": NaN,
+   "fused_coverage": 1.0,
+   "fused_AP": 0.62,
+   "fused_no_cnn_coverage": 1.0,
+   "fused_no_cnn_AP": 0.62,
+   "fused_precision": 0.508,
+   "fused_recall": 0.732,
+   "fused_F1": 0.6,
+   "fused_no_cnn_precision": 0.508,
+   "fused_no_cnn_recall": 0.732,
+   "fused_no_cnn_F1": 0.6,
+   "threshold": 0.8
+  }
+ ],
+ "correct_auc": [
+  {
+   "exercise": "jump_rope",
+   "test_clips": 206,
+   "correct_clips": 54,
+   "correct_threshold": 0.22,
+   "gru_correct_AUC": 0.991,
+   "fused_correct_called_correct": 0.815,
+   "fused_incorrect_caught": 0.98,
+   "fused_balanced_acc": 0.898,
+   "fused_no_cnn_correct_called_correct": 0.815,
+   "fused_no_cnn_incorrect_caught": 0.98,
+   "fused_no_cnn_balanced_acc": 0.898
+  },
+  {
+   "exercise": "plank",
+   "test_clips": 577,
+   "correct_clips": 54,
+   "correct_threshold": 0.29000000000000004,
+   "gru_correct_AUC": 0.853,
+   "fused_correct_called_correct": 0.0,
+   "fused_incorrect_caught": 0.99,
+   "fused_balanced_acc": 0.495,
+   "fused_no_cnn_correct_called_correct": 0.0,
+   "fused_no_cnn_incorrect_caught": 0.99,
+   "fused_no_cnn_balanced_acc": 0.495
+  }
+ ],
+ "demo": [
+  {
+   "exercise": "jump_rope",
+   "clip": "00075756",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "height=2 | no obvious issue | speed=0.75 rps",
+   "pipeline_level1": "correct",
+   "pipeline_faults": [],
+   "reps": 3,
+   "mean_score": 99,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "jump_rope",
+   "clip": "00265882",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "height=4 | no obvious issue | speed=1.00 rps",
+   "pipeline_level1": "correct",
+   "pipeline_faults": [],
+   "reps": 3,
+   "mean_score": 100,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "jump_rope",
+   "clip": "00245556",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "height=1 | no obvious issue | speed=0.75 rps",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "no_wrist_circles"
+   ],
+   "reps": 3,
+   "mean_score": 93,
+   "verdict_ok": false,
+   "error": null
+  },
+  {
+   "exercise": "jump_rope",
+   "clip": "00070921",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "no_jump"
+   ],
+   "qevd_tags": "height=1 | no jump",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "no_jump"
+   ],
+   "reps": 3,
+   "mean_score": 32,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "jump_rope",
+   "clip": "00021829",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "heels_only"
+   ],
+   "qevd_tags": "heels only | height=2 | no obvious issue",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "heels_only"
+   ],
+   "reps": 3,
+   "mean_score": 34,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "jump_rope",
+   "clip": "00041521",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "side_to_side"
+   ],
+   "qevd_tags": "height=3 | no obvious issue | side to side | speed=1.75 rps",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "side_to_side"
+   ],
+   "reps": 3,
+   "mean_score": 42,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "jump_rope",
+   "clip": "00166315",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "no_wrist_circles"
+   ],
+   "qevd_tags": "no wrist circles | not moving",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "no_jump",
+    "no_wrist_circles"
+   ],
+   "reps": 3,
+   "mean_score": 20,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "jump_rope",
+   "clip": "00266053",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "no_jump"
+   ],
+   "qevd_tags": "height=1 | no jump",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "no_jump"
+   ],
+   "reps": 3,
+   "mean_score": 30,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "jump_rope",
+   "clip": "00175134",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "heels_only"
+   ],
+   "qevd_tags": "heels only | height=1 | no obvious issue",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "heels_only"
+   ],
+   "reps": 3,
+   "mean_score": 33,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "jump_rope",
+   "clip": "00256160",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "side_to_side",
+    "no_wrist_circles"
+   ],
+   "qevd_tags": "no wrist circles | side to side",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "no_wrist_circles",
+    "side_to_side"
+   ],
+   "reps": 3,
+   "mean_score": 32,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "plank",
+   "clip": "00176435",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "average",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "hip_sag",
+    "on_knees"
+   ],
+   "reps": 3,
+   "mean_score": 30,
+   "verdict_ok": false,
+   "error": null
+  },
+  {
+   "exercise": "plank",
+   "clip": "00277226",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "average",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "hip_pike",
+    "on_knees"
+   ],
+   "reps": 3,
+   "mean_score": 34,
+   "verdict_ok": false,
+   "error": null
+  },
+  {
+   "exercise": "plank",
+   "clip": "00045297",
+   "qevd_level1": "correct",
+   "qevd_faults": [],
+   "qevd_tags": "average",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "hip_sag",
+    "on_knees"
+   ],
+   "reps": 3,
+   "mean_score": 32,
+   "verdict_ok": false,
+   "error": null
+  },
+  {
+   "exercise": "plank",
+   "clip": "00154156",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "hip_sag"
+   ],
+   "qevd_tags": "legs and hips on the floor",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "shoulders_shrugged"
+   ],
+   "reps": 3,
+   "mean_score": 28,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "plank",
+   "clip": "00109803",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "hip_pike"
+   ],
+   "qevd_tags": "high hips",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "hip_pike",
+    "hip_sag",
+    "on_knees"
+   ],
+   "reps": 3,
+   "mean_score": 32,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "plank",
+   "clip": "00041747",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "head_down"
+   ],
+   "qevd_tags": "head down",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "head_down",
+    "shoulders_shrugged"
+   ],
+   "reps": 3,
+   "mean_score": 32,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "plank",
+   "clip": "00101970",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "head_up"
+   ],
+   "qevd_tags": "head up",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "head_up"
+   ],
+   "reps": 3,
+   "mean_score": 42,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "plank",
+   "clip": "00202968",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "on_knees"
+   ],
+   "qevd_tags": "arms facing inward and on knees",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "hip_sag",
+    "on_knees"
+   ],
+   "reps": 3,
+   "mean_score": 12,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "plank",
+   "clip": "00208358",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "shoulders_shrugged"
+   ],
+   "qevd_tags": "shoulders shrugged up toward the ears",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "hip_pike"
+   ],
+   "reps": 3,
+   "mean_score": 41,
+   "verdict_ok": true,
+   "error": null
+  },
+  {
+   "exercise": "plank",
+   "clip": "00016883",
+   "qevd_level1": "incorrect",
+   "qevd_faults": [
+    "arms_wide"
+   ],
+   "qevd_tags": "arms too wide",
+   "pipeline_level1": "incorrect",
+   "pipeline_faults": [
+    "on_knees"
+   ],
+   "reps": 3,
+   "mean_score": 38,
+   "verdict_ok": true,
+   "error": null
+  }
+ ],
+ "minutes": 170.3
+}

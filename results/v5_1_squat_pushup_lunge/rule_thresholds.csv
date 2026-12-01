@@ -1,0 +1,15 @@
+exercise,fault,metric,dir,default,n_pos,n_neg,threshold,bal_acc,fitted
+squat,shallow,hip_drop,<,0.5,1972,3617,0.3133333333333333,0.786990846694755,True
+squat,knees_inward,knee_gap_ratio,<,0.8,80,276,0.875,0.9548913043478261,True
+squat,torso_lean,trunk_angle,>,50.0,5,25,50.0,,False
+squat,knees_over_toes,knee_fwd,>,0.45,0,0,0.45,,False
+squat,stance_wide,stance_ratio,>,1.7,929,3971,1.5,0.7105843251625956,True
+squat,stance_narrow,stance_ratio,<,0.75,769,3775,0.91,0.8577378379076637,True
+pushup,shallow,shoulder_drop,<,0.45,1552,2640,0.27999999999999997,0.8197340674789129,True
+pushup,hip_sag,hip_dev,>,0.05,0,3,0.05,,False
+pushup,hip_pike,hip_dev,<,-0.06,1,3,-0.06,,False
+pushup,no_lockout,elbow_max,<,155.0,0,0,155.0,,False
+lunge,shallow,hip_drop,<,0.43,1722,3692,0.2,0.63802373339474,True
+lunge,knee_over_toes,front_knee_fwd,>,0.25,138,289,0.2,0.7160749210170001,True
+lunge,torso_lean,trunk_angle,>,25.0,0,31,25.0,,False
+lunge,back_knee_straight,back_knee_angle,>,135.0,0,0,135.0,,False
